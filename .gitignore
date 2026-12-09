@@ -1,0 +1,16 @@
+# Runtime / user-uploaded dragon images
+uploads/*
+!uploads/.gitkeep
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Local logs
+*.log
